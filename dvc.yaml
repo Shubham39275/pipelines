@@ -6,7 +6,7 @@ plots:
 - dvclive/plots/metrics:
     x: step
 stages:
-    train:
+  train:
     cmd: python train.py
     deps:
     - train.py
